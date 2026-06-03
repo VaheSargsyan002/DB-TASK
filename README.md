@@ -185,7 +185,7 @@ docker-compose down -v
 
 Install nodemon for auto-restart on file changes:
 
-```bash
+```bash commands needed
 npm install --save-dev nodemon
 npm run dev
 `
